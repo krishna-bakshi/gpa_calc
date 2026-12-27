@@ -233,7 +233,7 @@ def produce_data(current_sem):
 def print_info(current_sem):
   produce_data(current_sem)
 
-  st.code(ascii_text, language=None)
+  # st.code(ascii_text, language=None)
 
   # Center-align table headers and cells
   st.markdown(

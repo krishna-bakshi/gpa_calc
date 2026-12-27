@@ -35,10 +35,10 @@ sem2={
 
 
 ### CHANGE THESE NUMBERS WITH EACH SEMESTER : ####
-current_sem = sem2
-sem_num = 2
-cumu_credits_before_current_sem = 20
-cumu_credits_after_current_sem = 42
+current_sem = sem3
+sem_num = 3
+cumu_credits_before_current_sem = 42
+cumu_credits_after_current_sem = 58
 
 ### ##############################################
 

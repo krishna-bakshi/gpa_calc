@@ -94,10 +94,29 @@ sem2={
 
 
 ### CHANGE THESE NUMBERS WITH EACH SEMESTER : ####
+# ---> just add new sem's total credit count :
+all_sem_total_credits = {
+  1 : 20,
+  2 : 22,
+  3 : 16,
+  4 : 0,
+  5 : 0,
+  6 : 0,
+  7 : 0,
+  8 : 0
+  }
+
+# ---> specify Current sem ! :
 current_sem = sem3
 sem_num = 3
-cumu_credits_before_current_sem = 42
-cumu_credits_after_current_sem = 58
+
+cumu_credits_before_current_sem = 0
+for i, value in all_sem_total_credits.items() :
+  if i <= sem_num-1 :
+    cumu_credits_before_current_sem += value
+
+
+cumu_credits_after_current_sem = sum(all_sem_total_credits.values())
 
 ### ##############################################
 
@@ -108,10 +127,10 @@ ascii_text = pyfiglet.figlet_format(f"SEM {sem_num}\nRESULTS", font="block")
 #
 # CGPA3= (current_sem["CGPA_old"]*cumu_credits_before_current_sem) + (sum(current_sem.AllValueThatIsAList[0])) * current_sem.AllValueThatIsAList[3])/cumu_credits_after_current_sem
 
+# Top most title
 st.html(
   f"<h1 style='font-size:40px; font-weight:600; text-align: center'>Krishna's GPA Calculator</h1>",
 )
-
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
